@@ -1,0 +1,88 @@
+[
+  {
+    "id": 1,
+    "name": "Organic Protein",
+    "image": "https://images.unsplash.com/photo-1593095948071-474c5cc2989d?w=600",
+    "price": 1299.0,
+    "weight": "1 kg",
+    "quantity": 10,
+    "description": "Premium organic protein powder designed to support your daily fitness and muscle recovery goals.",
+    "benefits": [
+      "High protein",
+      "Supports muscle recovery",
+      "Organic ingredients"
+    ],
+    "tags": [
+      "Best Selling",
+      "Organic"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Whey Protein",
+    "image": "https://images.unsplash.com/photo-1579722821273-0f6c7d44362f?w=600",
+    "price": 1799.0,
+    "weight": "1 kg",
+    "quantity": 8,
+    "description": "High-quality whey protein for active lifestyles and everyday workout recovery.",
+    "benefits": [
+      "High protein",
+      "Fast absorption",
+      "Muscle recovery"
+    ],
+    "tags": [
+      "Popular"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Fitness Granola",
+    "image": "https://images.unsplash.com/photo-1517093157656-b9eccef91cb1?w=600",
+    "price": 599.0,
+    "weight": "500 g",
+    "quantity": 15,
+    "description": "Crunchy fitness granola made with wholesome ingredients.",
+    "benefits": [
+      "High fibre",
+      "Healthy breakfast",
+      "Natural ingredients"
+    ],
+    "tags": [
+      "20% Off"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Energy Bar",
+    "image": "https://images.unsplash.com/photo-1622484212850-eb596d769edc?w=600",
+    "price": 199.0,
+    "weight": "60 g",
+    "quantity": 20,
+    "description": "Convenient energy bar for pre-workout and post-workout nutrition.",
+    "benefits": [
+      "Quick energy",
+      "Portable",
+      "Protein rich"
+    ],
+    "tags": [
+      "Best Selling"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Almond Butter",
+    "image": "https://images.unsplash.com/photo-1618040996337-56904b7850b9?w=600",
+    "price": 449.0,
+    "weight": "250 g",
+    "quantity": 12,
+    "description": "Natural almond butter packed with healthy fats and protein.",
+    "benefits": [
+      "Healthy fats",
+      "Protein",
+      "No artificial additives"
+    ],
+    "tags": [
+      "Organic"
+    ]
+  }
+]
